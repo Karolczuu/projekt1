@@ -15,7 +15,7 @@ def main():
         pobrane_cyfry = pobierz_liczby()
 
         print("\n\tWYNIKI")
-        checking(pobrane_cyfry, szukane_cyfry)
+        checking(szukane_cyfry, pobrane_cyfry)
 
         if pobrane_cyfry == szukane_cyfry:
             print("\n\n=== WYGRAŁEŚ!!! ===")

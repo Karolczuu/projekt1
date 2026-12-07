@@ -1,2 +1,6 @@
-# projekt1
-lab3
+# Projekt1 - LAB3
+
+Autorzy:
+Karol Dereziński,
+Oliwier Gomułczak,
+Bartosz Baran
